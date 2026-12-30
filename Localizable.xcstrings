@@ -1,0 +1,2267 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "Receiver disconnected": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Receiver disconnected"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "接收设备已断开"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Sender subscribed to pairing responses": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sender subscribed to pairing responses"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "发送方设备已订阅连接响应"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Bluetooth advertising failed: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bluetooth advertising failed: %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "蓝牙广播失败：%@"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Kiru Pixel Receiver": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kiru Pixel Receiver"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kiru Pixel 图片接收"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Could not start the Bluetooth receiver service": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Could not start the Bluetooth receiver service"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "蓝牙接收服务启动失败"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Write failed: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Write failed: %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "写入失败：%@"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Receiver accepted pairing": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Receiver accepted pairing"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "接收设备已接受连接"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Receiver declined or ended pairing": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Receiver declined or ended pairing"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "接收设备拒绝或结束了连接"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Answer received: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Answer received: %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "收到接收端答案：%@"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Receiver validation failed. Reveal paused.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Receiver validation failed. Reveal paused."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "接收端校验失败，本轮揭图已暂停"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Receiver validation failed. Select the photo again.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Receiver validation failed. Select the photo again."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "接收端校验失败，请重新选择图片开始"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Peer acknowledged stage %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Peer acknowledged stage %lld"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "对端已确认阶段 %lld"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Receiver conceded": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Receiver conceded"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "接收方主动停止游戏，判负"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Session complete: Receiver did not guess correctly": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Session complete: Receiver did not guess correctly"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "游戏结束：接收方未猜中"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Session complete: Receiver won": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Session complete: Receiver won"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "游戏结束：接收方获胜"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Switched to receiver": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Switched to receiver"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已切换为接收方"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Switched to sender": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Switched to sender"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已切换为发送方"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Photo Library": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Photo Library"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "相册"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Camera": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Camera"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "相机"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "PixelCam/1 ← CAPABILITIES: %@ mode; transfer protocol ready": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PixelCam/1 ← CAPABILITIES: %@ mode; transfer protocol ready"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PixelCam/1 ← CAPABILITIES：%@模式，统一游戏传输协议已就绪"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "PixelCam: Unsupported protocol version or device type": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PixelCam: Unsupported protocol version or device type"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PixelCam：不支持的协议版本或设备类型"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Failed to read receiver notification: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed to read receiver notification: %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "接收端通知读取失败：%@"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Subscribed to receiver responses. Sending pairing request.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Subscribed to receiver responses. Sending pairing request."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已订阅接收端响应，发送连接验证"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Could not subscribe to receiver responses: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Could not subscribe to receiver responses: %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "订阅接收端状态失败：%@"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Characteristic discovery failed": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Characteristic discovery failed"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "发现特征失败"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Service discovery failed": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Service discovery failed"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "发现服务失败"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Disconnected": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disconnected"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "连接已断开"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Unknown Error": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unknown Error"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未知错误"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Connection failed: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connection failed: %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "连接失败：%@"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Device": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Device"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "设备"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Connected to %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connected to %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已连接：%@"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Unknown Device": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unknown Device"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未知设备"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Full image received": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Full image received"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "原图已完整接收"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Mosaic displayed. Receiving the image chunk.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mosaic displayed. Receiving the image chunk."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "色块已显示，继续接收本阶段原图片段"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Stage data exceeds the declared length": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stage data exceeds the declared length"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "阶段数据长度超出声明范围"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Transfer interrupted: Packet sequence mismatch": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Transfer interrupted: Packet sequence mismatch"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "接收中断：包序号不连续"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Receiving": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Receiving"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "接收"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Mosaic stage %lld/%lld acknowledged; image %lld/%lld bytes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mosaic stage %lld/%lld acknowledged; image %lld/%lld bytes"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "色块阶段 %lld/%lld 已确认，原图 %lld/%lld 字节"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Receive failed: Incomplete stage or image chunk": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Receive failed: Incomplete stage or image chunk"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "接收失败：阶段数据或原图片段不完整"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Receiving image: %lld KB": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Receiving image: %lld KB"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开始接收图片：%lld KB"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Invalid image header": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Invalid image header"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "图片数据头无效"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Pairing request from %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pairing request from %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "收到发送方设备验证请求：%@"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "PixelCam/1 ← CAPTURE: Open the camera and wait for confirmation": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PixelCam/1 ← CAPTURE: Open the camera and wait for confirmation"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PixelCam/1 ← CAPTURE：打开手机摄像头，等待拍摄确认"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Receiving reverse-transfer stage %lld/%lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Receiving reverse-transfer stage %lld/%lld"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开始接收反向传输阶段 %lld/%lld"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Invalid reverse-transfer stage header": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Invalid reverse-transfer stage header"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "反向图片阶段头无效"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Session image cleared": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Session image cleared"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已清除本轮图片"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Receiver marked as lost": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Receiver marked as lost"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已判定接收方失败"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Receiver marked as won": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Receiver marked as won"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已判定接收方获胜"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Answer sent to the sender": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Answer sent to the sender"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "答案已发送给发送方设备"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Answer not sent: Pairing is unconfirmed, or text is empty or too long": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Answer not sent: Pairing is unconfirmed, or text is empty or too long"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "答案未发送：连接未确认或文本为空/过长"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Answer queue is unavailable. Try again.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Answer queue is unavailable. Try again."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "答案发送队列暂不可用，请重试"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Sending": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sending"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "发送"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Acknowledgment timed out. Reveal paused.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acknowledgment timed out. Reveal paused."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "接收确认超时，本轮揭图已暂停"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Acknowledgment timed out. Select the photo again.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acknowledgment timed out. Select the photo again."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "接收确认超时，请重新选择图片开始"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Sending reverse-transfer stage %lld/%lld, %lld bytes over the existing connection": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sending reverse-transfer stage %lld/%lld, %lld bytes over the existing connection"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "通过现有连接反向发送色块：第 %lld/%lld，%lld 字节"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Too many mosaic packets": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Too many mosaic packets"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "色块数据分片过多"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Bluetooth notification length is too small to send mosaic": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bluetooth notification length is too small to send mosaic"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "蓝牙通知长度不足，无法发送色块"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Sending mosaic stage %lld/%lld, %lld × %lld, %lld bytes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sending mosaic stage %lld/%lld, %lld × %lld, %lld bytes"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "分批发送色块：第 %lld/%lld 阶段，%lldx%lld，%lld 字节"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Bluetooth write length is too small": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bluetooth write length is too small"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "蓝牙写入长度不足"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Could not create mosaic": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Could not create mosaic"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "色块图生成失败"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Cannot send mosaic: Pairing is not confirmed": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cannot send mosaic: Pairing is not confirmed"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法发送色块：连接尚未确认"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Image exceeds 16 MB. Choose a smaller image.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Image exceeds 16 MB. Choose a smaller image."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "原图超过 16 MB，请选择较小图片"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "PixelCam/1 → CAPTURE: Request a photo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PixelCam/1 → CAPTURE: Request a photo"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PixelCam/1 → CAPTURE：请求相机拍摄游戏图像"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Returned to standard mode": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Returned to standard mode"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已返回普通游戏模式"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "PixelCam/1: Camera mode; waiting for a sender": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PixelCam/1: Camera mode; waiting for a sender"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PixelCam/1：相机模式，等待控制端连接"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Rejected sender: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rejected sender: %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已拒绝发送方设备：%@"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Accepted sender: %@. Notifying peer.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accepted sender: %@. Notifying peer."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已接受发送方设备：%@，正在通知发送端"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "PixelCam/1 → CAPABILITIES: %@ mode; RGB stages, image chunks, answers, and results": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PixelCam/1 → CAPABILITIES: %@ mode; RGB stages, image chunks, answers, and results"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PixelCam/1 → CAPABILITIES：模式 %@，RGB阶段、原图片段、答案、结算"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Connecting to %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connecting to %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在连接：%@"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Searching for nearby receivers": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Searching for nearby receivers"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开始搜索蓝牙接收设备"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Transfer Status": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Transfer Status"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "传输状态"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Received Image": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Received Image"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "收到的图片"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Switch Roles": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Switch Roles"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "交换攻守再来一局"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Return to Session": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Return to Session"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "返回游戏"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "No correct answer this time": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No correct answer this time"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这次没有猜中"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "You guessed correctly": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You guessed correctly"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你猜对了"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Session Complete": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Session Complete"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "游戏结束"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "You Won!": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You Won!"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "胜利！"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Allow Kiru Pixel to access the camera in Settings.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow Kiru Pixel to access the camera in Settings."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请在系统设置中允许 Kiru Pixel 访问摄像头。"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "No camera is available on this device. Use an iPhone or iPad with a camera.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No camera is available on this device. Use an iPhone or iPad with a camera."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此设备没有可用摄像头，请使用实体手机。"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Clear": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清除"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Close": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关闭"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Transfer Log": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Transfer Log"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "传输日志"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "No Transfer Logs Yet": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No Transfer Logs Yet"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "还没有传输日志"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "End Session (Concede)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "End Session (Concede)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "停止游戏（认输）"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Send Answer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send Answer"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "发送答案"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Enter an answer anytime": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter an answer anytime"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "随时输入答案"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Paired. Waiting for the sender to select a photo.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paired. Waiting for the sender to select a photo."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已匹配，等待发送方选择图片"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Revealing · %lld/%lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Revealing · %lld/%lld"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "同步揭图 · %lld/%lld"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Request Photo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Request Photo"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请求对方拍照"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Take Photo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Take Photo"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "拍照"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Select Photo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select Photo"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选择图片"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Paired. Select a photo to start.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paired. Select a photo to start."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "连接成功，选择一张图片开始游戏"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Clear Image": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear Image"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清除图片"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Select Another Photo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select Another Photo"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新选择图片"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Incorrect": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Incorrect"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "猜错"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Correct": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Correct"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "猜对"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Receiver ended the session and conceded": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Receiver ended the session and conceded"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "接收方已停止游戏，判负"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Answer: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Answer: %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "参与者回答：%@"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Revealing automatically · %lld/%lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Revealing automatically · %lld/%lld"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在自动揭图 · %lld/%lld"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Full image revealed": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Full image revealed"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "原图已揭开"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Select Session Photo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select Session Photo"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选择游戏图片"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Participant": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Participant"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "参与者"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Paired with %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paired with %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已匹配：%@"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Continue Searching": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue Searching"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "继续搜索"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Stop Searching": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop Searching"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "停止搜索"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Nearby Devices": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nearby Devices"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "附近设备"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Other Bluetooth device · RSSI %lld dBm": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Other Bluetooth device · RSSI %lld dBm"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "其他蓝牙设备 · 信号 %lld dBm"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Available to pair · RSSI %lld dBm": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Available to pair · RSSI %lld dBm"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "可匹配 · 信号 %lld dBm"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Kiru Pixel devices appear at the top": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kiru Pixel devices appear at the top"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "支持 Kiru Pixel 的设备会优先显示在顶部"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "No Devices Found": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No Devices Found"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "没有发现设备"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Searching for nearby devices": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Searching for nearby devices"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在查找附近设备"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Turn on Bluetooth to start a session": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn on Bluetooth to start a session"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请打开蓝牙以开始游戏"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Tap Start Session to find nearby receivers": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap Start Session to find nearby receivers"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "点击发起游戏，搜索附近的接收设备"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Start Session": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Start Session"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "发起游戏"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Waiting for a nearby device to pair": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waiting for a nearby device to pair"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你的设备正在等待其他参与者发起连接"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Share a photo guessing session nearby": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Share a photo guessing session nearby"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "把猜图游戏分享给附近的人"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Stopped": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stopped"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "停止"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Waiting": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waiting"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "等待中"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Searching": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Searching"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "搜索中"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Paired": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paired"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已匹配"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Disconnect Device": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disconnect Device"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "断开连接"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Disconnect": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disconnect"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "断开"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Connection status: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connection status: %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "连接状态：%@"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "%@ invites you to start a photo guessing session.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ invites you to start a photo guessing session."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 邀请你开始图片猜谜游戏。"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Allow": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "允许"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Decline": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Decline"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "拒绝"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Allow this device to pair?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow this device to pair?"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "允许设备连接？"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "OK": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "知道了"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Camera Unavailable": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Camera Unavailable"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法打开相机"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Unknown pairing response: %u": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unknown pairing response: %u"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "收到未知连接响应：%u"
+          }
+        }
+      },
+      "comment": "User-facing interface or transfer log. Preserve protocol identifiers, SF Symbols names, and measurement units. Interpolated values are supplied at runtime."
+    },
+    "Kiru Pixel": {
+      "comment": "App brand name. Keep unchanged in all languages.",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kiru Pixel"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kiru Pixel"
+          }
+        }
+      }
+    },
+    "Image %@ progress: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Image %@ progress: %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "图片%@进度：%@"
+          }
+        }
+      },
+      "comment": "Transfer progress log. First placeholder is the direction. Second is a complete percentage formatted with the current locale, including the percent symbol. Do not append a percent symbol."
+    }
+  },
+  "version": "1.0"
+}
